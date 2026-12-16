@@ -20,7 +20,7 @@ A Qiskit simulation of the **BB84 quantum key distribution protocol**. Alice and
 
 Each key bit is a single-qubit circuit run with `shots = 1` (one photon per bit). Each session's 512 circuits go to the Qiskit Aer `SamplerV2` in a single batch.
 
-![BB84 circuit with Eve](figures/full_circuit_eve.png)
+![BB84 circuit with Eve](full_circuit_eve.png)
 
 ## Results
 
