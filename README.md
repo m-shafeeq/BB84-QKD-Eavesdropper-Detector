@@ -36,7 +36,7 @@ Each key bit is a single-qubit circuit run with `shots = 1` (one photon per bit)
 
 The QBER rises linearly with eavesdropping and matches the theory of 0.25 × `p_eve`:
 
-![QBER vs p_eve](figures/qber_vs_peve.png)
+![QBER vs p_eve](qber_vs_peve.png)
 
 Natural noise stays under the threshold, but an attack does not:
 
