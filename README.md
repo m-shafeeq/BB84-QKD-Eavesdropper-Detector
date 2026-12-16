@@ -40,7 +40,7 @@ The QBER rises linearly with eavesdropping and matches the theory of 0.25 × `p_
 
 Natural noise stays under the threshold, but an attack does not:
 
-![Noise vs attack](figures/noise_vs_attack.png)
+![Noise vs attack](noise_vs_attack.png)
 
 **One-time pad demo:** the message `QUANTUM SAFE` was encrypted with Alice's key and decrypted correctly with Bob's key.
 
